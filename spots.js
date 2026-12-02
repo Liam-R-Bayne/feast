@@ -23,5 +23,8 @@ window.SPOTS = [
   {"id": "japan", "name": "Japan", "region": "", "country": "Japan", "continent": "Asia", "lat": null, "lng": null},
   {"id": "the-lions", "name": "The Lions", "region": "North Shore Mountains, British Columbia", "country": "Canada", "continent": "North America", "lat": 49.4575, "lng": -123.1883},
   {"id": "magic-wood", "name": "Magic Wood", "region": "Averstal, Graubünden", "country": "Switzerland", "continent": "Europe", "lat": 46.53, "lng": 9.44},
-  {"id": "stuttgart", "name": "Stuttgart", "region": "Baden-Württemberg", "country": "Germany", "continent": "Europe", "lat": 48.7758, "lng": 9.1829}
+  {"id": "stuttgart", "name": "Stuttgart", "region": "Baden-Württemberg", "country": "Germany", "continent": "Europe", "lat": 48.7758, "lng": 9.1829},
+  {"id": "onomea-falls", "name": "Onomea Falls", "region": "Onomea Bay, near Hilo, Big Island, Hawaii", "country": "United States", "continent": "Oceania", "lat": 19.8104, "lng": -155.0952},
+  {"id": "nazare", "name": "Nazaré", "region": "Praia do Norte, Leiria", "country": "Portugal", "continent": "Europe", "lat": 39.6044, "lng": -9.0853},
+  {"id": "goat-ridge", "name": "Goat Ridge", "region": "Above Squamish, British Columbia", "country": "Canada", "continent": "North America", "lat": 49.6366, "lng": -123.1252}
 ];
